@@ -1,6 +1,6 @@
 # Welcome to the Botter wiki!
 
-<p align="center"><img width=200 src="https://github.com/CoolONEOfficial/Botter/raw/master/logo.png" alt="Botter logo"></p>
+<p align="center"><img width=200 src="https://github.com/CoolONEOfficial/Botter/raw/main/logo.png" alt="Botter logo"></p>
 
 ## What is Botter?
 
